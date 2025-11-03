@@ -25,7 +25,7 @@ jobs:
           node-version-file: .nvmrc
 
       - name: 📥 Download deps
-        uses: bahmutov/npm-install@6cee6086f1bf4467050e9a51e94bfb71b44cbc39
+        uses: bahmutov/npm-install@3e063b974f0d209807684aa23e534b3dde517fd9
 
       - name: 🏗️ Build project
         run: npm run build
